@@ -24,11 +24,14 @@ body {
 }
 /* Liste des services */
 .services-list {
+    display: flex;
+    justify-content: space-between;
     list-style-type: square;
     padding-left: 20px;
     color: white;
 }
 .item {
+    
     margin-bottom: 8px;
 }
 /*lien de contact*/
@@ -42,6 +45,7 @@ body {
 }
 /*liste de contact*/
 .contact-list {
+    
     padding-left: 20px;
     color: white;
 }
