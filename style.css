@@ -1,19 +1,164 @@
-/* Style général */
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: black;
-    color: black;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-/* Sections */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  color: #333;
+}
+
+header {
+  background: #fff;
+  padding: 15px 30px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.Titre {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ff4e4e;
+}
+
+
+.search {
+  display: flex;
+  gap: px;
+}
+
+.search input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.search button {
+  padding: 6px 10px;
+  background: #f4efef;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+#Prensentation {
+  padding: 40px 20px;
+  text-align: center;
+  background: #fff;
+  margin-top: 20px;
+}
+
+#Prensentation h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+#Prensentation p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: auto;
+}
+
+.catalogue {
+  margin: 40px auto;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+.catalogue-item {
+  background: hsl(0, 0%, 97%);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.catalogue-item img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.catalogue-item h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 20px;
+  margin-top: 40px;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-rangées h3,
+.footer-rangées a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-rangées ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.footer-rangées li {
+  margin-bottom: 6px;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom a {
+  color: #bbb;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
 .section {
     background-color: black;
     margin: 20px;
     padding: 20px;
     border-radius: 8px;
 }
-/*titres */
+
 .title {
     color: white;
     margin-bottom: 15px;
@@ -22,7 +167,7 @@ body {
     color: white;
     margin-bottom: 15px;
 }
-/* Liste des services */
+
 .services-list {
     display: flex;
     justify-content: space-between;
@@ -34,7 +179,7 @@ body {
     
     margin-bottom: 8px;
 }
-/*lien de contact*/
+
 .contact-link {
     color: #c0392b;
     text-decoration: none;
@@ -43,10 +188,9 @@ body {
 .contact-link {
     text-decoration: underline;
 }
-/*liste de contact*/
+
 .contact-list {
     
     padding-left: 20px;
     color: white;
 }
-/*fond du site*/
