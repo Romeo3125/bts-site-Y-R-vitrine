@@ -1,0 +1,48 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: black;
+}
+/* Sections */
+.section {
+    background-color: black;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+/*titres */
+.title {
+    color: white;
+    margin-bottom: 15px;
+}
+.title-contact {
+    color: white;
+    margin-bottom: 15px;
+}
+/* Liste des services */
+.services-list {
+    list-style-type: square;
+    padding-left: 20px;
+    color: white;
+}
+.item {
+    margin-bottom: 8px;
+}
+/*lien de contact*/
+.contact-link {
+    color: #c0392b;
+    text-decoration: none;
+    font-weight: bold;
+}
+.contact-link {
+    text-decoration: underline;
+}
+/*liste de contact*/
+.contact-list {
+    padding-left: 20px;
+    color: white;
+}
+/*fond du site*/
