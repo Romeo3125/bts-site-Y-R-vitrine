@@ -10,7 +10,6 @@ body {
   color: #333;
 }
 
-
 header {
   background: #fff;
   padding: 15px 30px;
@@ -151,4 +150,47 @@ nav a:hover {
   color: #bbb;
   margin: 0 10px;
   text-decoration: none;
+}
+
+.section {
+    background-color: black;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.title {
+    color: white;
+    margin-bottom: 15px;
+}
+.title-contact {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.services-list {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: square;
+    padding-left: 20px;
+    color: white;
+}
+.item {
+    
+    margin-bottom: 8px;
+}
+
+.contact-link {
+    color: #c0392b;
+    text-decoration: none;
+    font-weight: bold;
+}
+.contact-link {
+    text-decoration: underline;
+}
+
+.contact-list {
+    
+    padding-left: 20px;
+    color: white;
 }
