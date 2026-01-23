@@ -152,19 +152,22 @@ nav a:hover {
   text-decoration: none;
 }
 
+
+/* yann */
 .section {
-    background-color: black;
+    background-color: #fcf8ca;
     margin: 20px;
     padding: 20px;
     border-radius: 8px;
+    
 }
 
 .title {
-    color: white;
+    color: black;
     margin-bottom: 15px;
 }
 .title-contact {
-    color: white;
+    color: black;
     margin-bottom: 15px;
 }
 
@@ -173,11 +176,12 @@ nav a:hover {
     justify-content: space-between;
     list-style-type: square;
     padding-left: 20px;
-    color: white;
+    color: black;
 }
 .item {
     
     margin-bottom: 8px;
+    color: #0d0d0d;
 }
 
 .contact-link {
