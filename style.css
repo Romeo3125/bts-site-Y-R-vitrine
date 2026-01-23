@@ -11,7 +11,7 @@ body {
 }
 
 header {
-  background: #fff;
+  background:#fcf8ca;
   padding: 15px 30px;
   border-bottom: 1px solid #ddd;
   display: flex;
@@ -111,8 +111,8 @@ nav a:hover {
 
 
 .footer {
-  background: #111;
-  color: #fff;
+  background: #fcf8ca;
+  color: #0d0d0d;
   padding: 40px 20px;
   margin-top: 40px;
 }
@@ -126,7 +126,7 @@ nav a:hover {
 
 .footer-rangées h3,
 .footer-rangées a {
-  color: #fff;
+  color: #0f0f0f;
   text-decoration: none;
 }
 
@@ -147,7 +147,7 @@ nav a:hover {
 }
 
 .footer-bottom a {
-  color: #bbb;
+  color: #171717;
   margin: 0 10px;
   text-decoration: none;
 }
